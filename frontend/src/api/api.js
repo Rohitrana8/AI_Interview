@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-    baseURL: "http://127.0.0.1:8000",
+    baseURL: "https://ai-interview-2-lhm4.onrender.com",
 });
 
 api.interceptors.request.use((config) => {
