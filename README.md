@@ -78,6 +78,6 @@ https://ai-interview-2-lhm4.onrender.com/docs
 
 **Rohit Kumar**
 
-B.Sc. Artificial Intelligence & Machine Learning
+Bachelor's in Artificial Intelligence & Machine Learning
 
 GitHub: https://github.com/Rohitrana8
